@@ -1,8 +1,8 @@
-# Delete Your Account & Data — Empire Ledger: Idle Tycoon
+# Delete Your Account & Data — Empire Ledger
 
 **Developer:** 3StarStudio · **Contact:** 3starsstudioo@gmail.com
 
-This page explains how to delete the account and data that **Empire Ledger: Idle Tycoon** (by **3StarStudio**) stores on our servers. It exists so you can request deletion even if you no longer have the App installed.
+This page explains how to delete the account and data that **Empire Ledger** (by **3StarStudio**) stores on our servers. It exists so you can request deletion even if you no longer have the App installed.
 
 ---
 

@@ -2,7 +2,7 @@
 
 Privacy and data information for our apps.
 
-## Empire Ledger: Idle Tycoon
+## Empire Ledger
 - [Privacy Policy](./privacy-policy)
 - [Delete Your Account & Data](./delete-account)
 - [Support](./support)

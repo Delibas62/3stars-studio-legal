@@ -1,8 +1,8 @@
-# Support — Empire Ledger: Idle Tycoon
+# Support — Empire Ledger
 
 **Developer:** 3StarStudio · **Contact:** 3starsstudioo@gmail.com
 
-Need help with **Empire Ledger: Idle Tycoon**? Write to us at **3starsstudioo@gmail.com**. We read every message and usually answer within two working days. Telling us your phone model and what happened (a screenshot helps) lets us fix things faster.
+Need help with **Empire Ledger**? Write to us at **3starsstudioo@gmail.com**. We read every message and usually answer within two working days. Telling us your phone model and what happened (a screenshot helps) lets us fix things faster.
 
 ---
 
